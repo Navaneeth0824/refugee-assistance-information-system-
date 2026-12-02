@@ -1,0 +1,38 @@
+{
+  "short_name": "RAIS",
+  "name": "RAIS – Refugee Assistance Information System",
+  "description": "Cloud-powered mobile application for refugee aid coordination and essential services.",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "192x192 512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#0c3d6f",
+  "theme_color": "#026bc9",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone", "minimal-ui"],
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "categories": ["humanitarian", "social", "productivity", "utilities"],
+  "shortcuts": [
+    {
+      "name": "Find Services",
+      "url": "/refugee/services",
+      "description": "Browse food, shelter, healthcare, and education"
+    },
+    {
+      "name": "Request Assistance",
+      "url": "/refugee/request-new",
+      "description": "Submit a new aid request"
+    },
+    {
+      "name": "Track Requests",
+      "url": "/refugee/requests",
+      "description": "Check live status of aid requests"
+    }
+  ]
+}

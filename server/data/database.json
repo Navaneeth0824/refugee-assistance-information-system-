@@ -1,0 +1,682 @@
+{
+  "users": [
+    {
+      "uid": "admin-001",
+      "email": "admin@rais.org",
+      "passwordHash": "$2b$10$pAwn4NLBYmXzRy.NzkBp3ulO.RwIzQk7ioaEQiPsMuvAvv1cIen4u",
+      "role": "admin",
+      "displayName": "System Administrator",
+      "createdAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "uid": "refugee-31900",
+      "email": "refugee_test@unhcr.org",
+      "passwordHash": "$2b$10$4YX4x.AkCbRwJJ8WbmV1cuA4l2rPCQMf0WRpq3w5pUd7PP6fmzT2y",
+      "role": "refugee",
+      "displayName": "Farah Nour",
+      "createdAt": "2026-10-22T04:22:11.900Z"
+    },
+    {
+      "uid": "refugee-85365",
+      "email": "refugee_4801@unhcr.org",
+      "passwordHash": "$2b$10$vfmxYmkiQeY2ZQk21Vx9wuVcjmLZlgo7z1lHq3hHkOjoiWBUyYZfe",
+      "role": "refugee",
+      "displayName": "Farah Nour",
+      "createdAt": "2026-10-22T04:24:45.365Z"
+    },
+    {
+      "uid": "refugee-68571",
+      "email": "navaneeth@gmail.com",
+      "passwordHash": "$2b$10$LNL4wNQx0hYvW2h1Xli5vuDI0HDkKQ.e2elnHqqxouZutnXQ5Iasa",
+      "role": "refugee",
+      "displayName": "Navaneeth Sarode",
+      "createdAt": "2026-10-22T04:36:08.571Z"
+    },
+    {
+      "uid": "ngo-crescent-001",
+      "email": "ngo@rais.org",
+      "passwordHash": "$2b$10$Adb1owcqzhpJCmC/N3SsGOeF3URVkq.v1qsQRo23Gyo3mQTu0ck4e",
+      "role": "ngo",
+      "displayName": "Crescent Relief International",
+      "createdAt": "2026-10-22T11:40:01.175Z"
+    }
+  ],
+  "refugee_profiles": [
+    {
+      "uid": "refugee-68571",
+      "fullName": "Navaneeth Sarode",
+      "email": "navaneeth@gmail.com",
+      "phone": "9113833654",
+      "nationality": "indian",
+      "campLocation": "Zaatari Camp, Sector 4, Block B",
+      "familySize": 3,
+      "idType": "UNHCR Registration Certificate",
+      "idNumber": "UNHCR-JOR-2024-98421",
+      "verificationStatus": "verified",
+      "verificationNotes": "in progress",
+      "documentUrl": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=600&q=80",
+      "medicalNeeds": "",
+      "skills": "",
+      "preferredLanguage": "English",
+      "createdAt": "2026-10-22T04:36:08.572Z",
+      "verifiedAt": "2026-10-22T11:50:35.869Z",
+      "verifiedBy": "System Administrator"
+    },
+    {
+      "uid": "refugee-85365",
+      "fullName": "Farah Nour",
+      "email": "refugee_4801@unhcr.org",
+      "phone": "+962 78 555 1234",
+      "nationality": "Syrian",
+      "campLocation": "Azraq Camp, Village 3",
+      "familySize": 5,
+      "idType": "UNHCR Registration Certificate",
+      "idNumber": "REG-085366",
+      "verificationStatus": "verified",
+      "verificationNotes": "Identity confirmed via UNHCR cross-check registry.",
+      "createdAt": "2026-10-22T04:24:45.366Z",
+      "verifiedAt": "2026-10-22T04:24:45.618Z",
+      "verifiedBy": "Chief Field Auditor"
+    },
+    {
+      "uid": "refugee-31900",
+      "fullName": "Farah Nour",
+      "email": "refugee_test@unhcr.org",
+      "phone": "+962 78 555 1234",
+      "nationality": "Syrian",
+      "campLocation": "Azraq Camp, Village 3",
+      "familySize": 5,
+      "idType": "UNHCR Registration Certificate",
+      "idNumber": "REG-931902",
+      "verificationStatus": "verified",
+      "verificationNotes": "done",
+      "createdAt": "2026-10-22T04:22:11.902Z",
+      "verifiedAt": "2026-10-22T11:46:55.501Z",
+      "verifiedBy": "System Administrator"
+    }
+  ],
+  "ngo_profiles": [
+    {
+      "uid": "ngo-crescent-001",
+      "orgName": "Crescent Relief International",
+      "registrationNumber": "UNHCR-NGO-2026-0842",
+      "categories": [
+        "food",
+        "healthcare",
+        "shelter",
+        "education",
+        "emergency"
+      ],
+      "contactPerson": "Director Amina Al-Zahra",
+      "phone": "+962 79 123 4567",
+      "operatingArea": "Zaatari, Azraq & Transit Camps",
+      "email": "ngo@rais.org",
+      "website": "https://crescentrelief.org",
+      "description": "UNHCR-accredited humanitarian organization providing high-priority food parcels, health clinic triage, thermal shelter materials, and educational access.",
+      "isVerified": true,
+      "createdAt": "2026-10-22T11:40:01.175Z"
+    }
+  ],
+  "services": [
+    {
+      "id": "srv-food-101",
+      "ngoId": "ngo-crescent-001",
+      "ngoName": "Crescent Relief International",
+      "category": "food",
+      "title": "Emergency Family Food Basket & Essential Rations",
+      "description": "Fortified bi-weekly staple ration parcel containing 25kg flour, rice, lentils, vegetable oil, iodized salt, sugar, and high-nutrition infant milk powder.",
+      "eligibility": "All registered displaced families and newly arrived camp residents.",
+      "location": "Central Food Distribution Point - Sector 4",
+      "operatingHours": "Daily 08:00 AM - 04:00 PM",
+      "contactPhone": "+962 79 123 4567",
+      "capacity": 500,
+      "enrolledCount": 120,
+      "status": "active",
+      "urgencyLevel": "high",
+      "tags": [
+        "Food Parcel",
+        "Nutrition",
+        "Flour & Rice",
+        "Infant Care"
+      ],
+      "createdAt": "2026-10-22T11:40:01.175Z"
+    },
+    {
+      "id": "srv-health-202",
+      "ngoId": "ngo-crescent-001",
+      "ngoName": "Crescent Relief International",
+      "category": "healthcare",
+      "title": "Primary Health Clinic & Pediatric Consultations",
+      "description": "Comprehensive outpatient medical examinations, maternal checkups, essential chronic medicine refills (insulin, hypertension), and emergency wound treatment.",
+      "eligibility": "Open to all refugees with or without prior medical appointment.",
+      "location": "Crescent Medical Hub - Gate 2 Clinic",
+      "operatingHours": "24 Hours Emergency Clinic",
+      "contactPhone": "+962 79 888 2211",
+      "capacity": 350,
+      "enrolledCount": 85,
+      "status": "active",
+      "urgencyLevel": "emergency",
+      "tags": [
+        "Doctor Visit",
+        "Pediatrics",
+        "Prescription Medicine",
+        "First Aid"
+      ],
+      "createdAt": "2026-10-22T11:40:01.175Z"
+    },
+    {
+      "id": "srv-shelter-303",
+      "ngoId": "ngo-crescent-001",
+      "ngoName": "Crescent Relief International",
+      "category": "shelter",
+      "title": "Winterized Family Shelter Kit & Thermal Insulation",
+      "description": "Extreme-weather relief package featuring waterproof tarpaulins, all-season foam mattresses, 4 thermal fleece blankets, insulation floor sheeting, and kerosene heater.",
+      "eligibility": "Families residing in prefabricated shelters, tents, or temporary transit compounds.",
+      "location": "Warehouse Logistics Compound - North Depot",
+      "operatingHours": "Mon - Fri 09:00 AM - 05:00 PM",
+      "contactPhone": "+962 79 333 4455",
+      "capacity": 250,
+      "enrolledCount": 64,
+      "status": "active",
+      "urgencyLevel": "high",
+      "tags": [
+        "Shelter Kit",
+        "Thermal Blankets",
+        "Tarpaulin",
+        "Weatherproofing"
+      ],
+      "createdAt": "2026-10-22T11:40:01.175Z"
+    },
+    {
+      "id": "srv-edu-404",
+      "ngoId": "ngo-crescent-001",
+      "ngoName": "Crescent Relief International",
+      "category": "education",
+      "title": "Youth Learning Center & School Supply Kits",
+      "description": "Accredited remedial education, literacy & numeracy training, English classes, school backpacks, stationery kits, and psychosocial play areas for children ages 5-16.",
+      "eligibility": "School-age displaced children and youth out of formal education.",
+      "location": "Hope Education Center - Zone B",
+      "operatingHours": "Sun - Thu 08:30 AM - 02:30 PM",
+      "contactPhone": "+962 79 555 7788",
+      "capacity": 180,
+      "enrolledCount": 42,
+      "status": "active",
+      "urgencyLevel": "medium",
+      "tags": [
+        "Schooling",
+        "Literacy",
+        "Backpacks & Books",
+        "Youth Skills"
+      ],
+      "createdAt": "2026-10-22T11:40:01.175Z"
+    },
+    {
+      "id": "srv-emerg-505",
+      "ngoId": "ngo-crescent-001",
+      "ngoName": "Crescent Relief International",
+      "category": "emergency",
+      "title": "24/7 Rapid Crisis Response & Emergency Medical Evacuation",
+      "description": "Dedicated emergency dispatch unit for acute medical distress, sudden extreme weather damage, missing family tracing, and urgent transport to referral hospitals.",
+      "eligibility": "Any individual or family facing acute risk or critical medical distress.",
+      "location": "Emergency Operations Command Post - Main Camp Entrance",
+      "operatingHours": "24/7 Rapid Response",
+      "contactPhone": "+962 79 999 0000",
+      "capacity": 100,
+      "enrolledCount": 15,
+      "status": "active",
+      "urgencyLevel": "emergency",
+      "tags": [
+        "Ambulance Evacuation",
+        "Trauma",
+        "Rapid Aid",
+        "24/7 Hotline"
+      ],
+      "createdAt": "2026-10-22T11:40:01.175Z"
+    }
+  ],
+  "requests": [
+    {
+      "id": "req-34853",
+      "status": "completed",
+      "voucherCode": "RAIS-F7KO7-4853",
+      "createdAt": "2026-10-24T04:40:34.853Z",
+      "updatedAt": "2026-10-24T04:41:37.235Z",
+      "history": [
+        {
+          "status": "pending",
+          "timestamp": "2026-10-24T04:40:34.853Z",
+          "note": "Assistance ticket registered in system"
+        },
+        {
+          "status": "accepted",
+          "timestamp": "2026-10-24T04:41:26.115Z",
+          "note": "Request accepted by Crescent Relief International. Assigned to field dispatch."
+        },
+        {
+          "status": "completed",
+          "timestamp": "2026-10-24T04:41:37.235Z",
+          "note": "Aid parcel confirmed handed over and fully delivered."
+        }
+      ],
+      "refugeeId": "refugee-68571",
+      "refugeeName": "Navaneeth Sarode",
+      "refugeeLocation": "Zaatari Camp, Sector 4, Block B",
+      "refugeePhone": "9113833654",
+      "serviceId": "srv-food-101",
+      "serviceTitle": "Emergency Family Food Basket & Essential Rations",
+      "category": "food",
+      "title": "Aid Request: Emergency Family Food Basket & Essential Rations",
+      "description": "Request for assistance under Emergency Family Food Basket & Essential Rations. Immediate aid needed for family.",
+      "urgency": "medium",
+      "assignedNgoId": "ngo-crescent-001",
+      "assignedNgoName": "Crescent Relief International",
+      "familyCount": 3,
+      "fulfillmentNotes": "Aid parcel confirmed handed over and fully delivered."
+    },
+    {
+      "id": "req-22521",
+      "status": "completed",
+      "voucherCode": "RAIS-YQGA5-2521",
+      "createdAt": "2026-10-24T04:13:42.521Z",
+      "updatedAt": "2026-10-24T04:14:23.678Z",
+      "history": [
+        {
+          "status": "pending",
+          "timestamp": "2026-10-24T04:13:42.521Z",
+          "note": "Assistance ticket registered in system"
+        },
+        {
+          "status": "accepted",
+          "timestamp": "2026-10-24T04:14:18.304Z",
+          "note": "Request accepted by Crescent Relief International. Assigned to field dispatch."
+        },
+        {
+          "status": "completed",
+          "timestamp": "2026-10-24T04:14:23.678Z",
+          "note": "Aid parcel confirmed handed over and fully delivered."
+        }
+      ],
+      "refugeeId": "refugee-68571",
+      "refugeeName": "Navaneeth Sarode",
+      "refugeeLocation": "Zaatari Camp, Sector 4, Block B",
+      "refugeePhone": "9113833654",
+      "serviceId": "srv-food-101",
+      "serviceTitle": "Emergency Family Food Basket & Essential Rations",
+      "category": "food",
+      "title": "Aid Request: Emergency Family Food Basket & Essential Rations",
+      "description": "Request for assistance under Emergency Family Food Basket & Essential Rations. Immediate aid needed for family.",
+      "urgency": "medium",
+      "assignedNgoId": "ngo-crescent-001",
+      "assignedNgoName": "Crescent Relief International",
+      "familyCount": 3,
+      "fulfillmentNotes": "Aid parcel confirmed handed over and fully delivered."
+    },
+    {
+      "id": "req-31227",
+      "status": "pending",
+      "voucherCode": "RAIS-KMEFF-1227",
+      "createdAt": "2026-10-23T11:55:31.227Z",
+      "updatedAt": "2026-10-23T11:55:31.227Z",
+      "history": [
+        {
+          "status": "pending",
+          "timestamp": "2026-10-23T11:55:31.227Z",
+          "note": "Assistance ticket registered in system"
+        }
+      ],
+      "refugeeId": "refugee-68571",
+      "refugeeName": "Navaneeth Sarode",
+      "refugeeLocation": "Zaatari Camp, Sector 4, Block B",
+      "refugeePhone": "9113833654",
+      "serviceId": "srv-shelter-303",
+      "serviceTitle": "Winterized Family Shelter Kit & Thermal Insulation",
+      "category": "shelter",
+      "title": "Aid Request: Winterized Family Shelter Kit & Thermal Insulation",
+      "description": "Request for assistance under Winterized Family Shelter Kit & Thermal Insulation. Immediate aid needed for family.",
+      "urgency": "medium",
+      "assignedNgoId": "ngo-crescent-001",
+      "assignedNgoName": "Crescent Relief International",
+      "familyCount": 3
+    },
+    {
+      "id": "req-46895",
+      "status": "completed",
+      "voucherCode": "RAIS-JCSCH-6895",
+      "createdAt": "2026-10-23T09:40:46.895Z",
+      "updatedAt": "2026-10-23T12:03:27.466Z",
+      "history": [
+        {
+          "status": "pending",
+          "timestamp": "2026-10-23T09:40:46.895Z",
+          "note": "Assistance ticket registered in system"
+        },
+        {
+          "status": "accepted",
+          "timestamp": "2026-10-23T09:41:16.685Z",
+          "note": "Accepted by Crescent Relief International. Preparing assistance package."
+        },
+        {
+          "status": "completed",
+          "timestamp": "2026-10-23T12:03:27.466Z",
+          "note": "Aid package physically handed over and QR voucher redeemed at distribution gate."
+        }
+      ],
+      "refugeeId": "refugee-68571",
+      "refugeeName": "Navaneeth Sarode",
+      "refugeeLocation": "Zaatari Camp, Sector 4, Block B",
+      "refugeePhone": "9113833654",
+      "serviceId": "srv-shelter-303",
+      "serviceTitle": "Winterized Family Shelter Kit & Thermal Insulation",
+      "category": "shelter",
+      "title": "NMNK",
+      "description": "NN",
+      "urgency": "medium",
+      "assignedNgoId": "ngo-crescent-001",
+      "assignedNgoName": "Crescent Relief International",
+      "familyCount": 3,
+      "fulfillmentNotes": "Aid package physically handed over and QR voucher redeemed at distribution gate."
+    },
+    {
+      "id": "req-12416",
+      "status": "in_progress",
+      "voucherCode": "RAIS-BX0LQ-2416",
+      "createdAt": "2026-10-22T11:43:32.416Z",
+      "updatedAt": "2026-10-22T11:45:37.304Z",
+      "history": [
+        {
+          "status": "pending",
+          "timestamp": "2026-10-22T11:43:32.416Z",
+          "note": "Assistance ticket registered in system"
+        },
+        {
+          "status": "accepted",
+          "timestamp": "2026-10-22T11:44:49.765Z",
+          "note": "Accepted by Crescent Relief International. Preparing assistance package."
+        },
+        {
+          "status": "in_progress",
+          "timestamp": "2026-10-22T11:45:15.269Z",
+          "note": "ready"
+        },
+        {
+          "status": "in_progress",
+          "timestamp": "2026-10-22T11:45:37.304Z",
+          "note": "delivered"
+        }
+      ],
+      "refugeeId": "refugee-68571",
+      "refugeeName": "Navaneeth Sarode",
+      "refugeeLocation": "Zaatari Camp, Sector 4, Block B",
+      "refugeePhone": "9113833654",
+      "serviceId": "srv-food-101",
+      "serviceTitle": "Emergency Family Food Basket & Essential Rations",
+      "category": "food",
+      "title": "Aid Request: Emergency Family Food Basket & Essential Rations",
+      "description": "Request for assistance under Emergency Family Food Basket & Essential Rations. Immediate aid needed for family.",
+      "urgency": "medium",
+      "assignedNgoId": "ngo-crescent-001",
+      "assignedNgoName": "Crescent Relief International",
+      "familyCount": 3,
+      "fulfillmentNotes": "delivered"
+    },
+    {
+      "id": "req-31585",
+      "status": "accepted",
+      "voucherCode": "RAIS-GS26W-1585",
+      "createdAt": "2026-10-22T04:37:11.585Z",
+      "updatedAt": "2026-10-22T11:45:01.906Z",
+      "history": [
+        {
+          "status": "pending",
+          "timestamp": "2026-10-22T04:37:11.585Z",
+          "note": "Assistance ticket registered in system"
+        },
+        {
+          "status": "accepted",
+          "timestamp": "2026-10-22T11:45:01.906Z",
+          "note": "Accepted by Crescent Relief International. Preparing assistance package."
+        }
+      ],
+      "refugeeId": "refugee-68571",
+      "refugeeName": "Navaneeth Sarode",
+      "refugeeLocation": "Zaatari Camp, Sector 4, Block B",
+      "refugeePhone": "9113833654",
+      "serviceId": null,
+      "serviceTitle": "General FOOD Assistance",
+      "category": "food",
+      "title": "food ration",
+      "description": "urgent",
+      "urgency": "medium",
+      "assignedNgoId": "ngo-crescent-001",
+      "assignedNgoName": "Crescent Relief International",
+      "familyCount": 3,
+      "fulfillmentNotes": "Accepted by Crescent Relief International. Preparing assistance package."
+    },
+    {
+      "id": "req-85592",
+      "status": "in_progress",
+      "voucherCode": "RAIS-8A2A4-5592",
+      "createdAt": "2026-10-22T04:24:45.592Z",
+      "updatedAt": "2026-10-22T04:24:45.599Z",
+      "history": [
+        {
+          "status": "pending",
+          "timestamp": "2026-10-22T04:24:45.592Z",
+          "note": "Assistance ticket registered in system"
+        },
+        {
+          "status": "in_progress",
+          "timestamp": "2026-10-22T04:24:45.599Z",
+          "note": "Status updated to in_progress"
+        }
+      ],
+      "category": "healthcare",
+      "title": "Pediatric Care & Chronic Medication Request",
+      "description": "Prescription refill for insulin and infant health checkup needed.",
+      "refugeeId": "refugee-85365",
+      "refugeeName": "Farah Nour",
+      "refugeeLocation": "Azraq Camp, Village 3",
+      "familyCount": 5,
+      "urgency": "high"
+    },
+    {
+      "id": "req-06079",
+      "status": "in_progress",
+      "voucherCode": "RAIS-QO7RY-6079",
+      "createdAt": "2026-10-22T04:23:26.079Z",
+      "updatedAt": "2026-10-22T04:23:26.085Z",
+      "history": [
+        {
+          "status": "pending",
+          "timestamp": "2026-10-22T04:23:26.079Z",
+          "note": "Assistance ticket registered in system"
+        },
+        {
+          "status": "in_progress",
+          "timestamp": "2026-10-22T04:23:26.085Z",
+          "note": "Status updated to in_progress"
+        }
+      ],
+      "category": "healthcare",
+      "title": "Pediatric Care & Chronic Medication Request",
+      "description": "Prescription refill for insulin and infant health checkup needed.",
+      "refugeeName": "Farah Nour",
+      "refugeeLocation": "Azraq Camp, Village 3",
+      "familyCount": 5,
+      "urgency": "high"
+    },
+    {
+      "id": "req-32140",
+      "status": "in_progress",
+      "voucherCode": "RAIS-54PEX-2140",
+      "createdAt": "2026-10-22T04:22:12.140Z",
+      "updatedAt": "2026-10-22T04:22:12.146Z",
+      "history": [
+        {
+          "status": "pending",
+          "timestamp": "2026-10-22T04:22:12.140Z",
+          "note": "Assistance ticket registered in system"
+        },
+        {
+          "status": "in_progress",
+          "timestamp": "2026-10-22T04:22:12.146Z",
+          "note": "Status updated to in_progress"
+        }
+      ],
+      "category": "healthcare",
+      "title": "Pediatric Care & Chronic Medication Request",
+      "description": "Prescription refill for insulin and infant health checkup needed.",
+      "refugeeId": "refugee-31900",
+      "refugeeName": "Farah Nour",
+      "refugeeLocation": "Azraq Camp, Village 3",
+      "familyCount": 5,
+      "urgency": "high"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif-97237",
+      "timestamp": "2026-10-24T04:41:37.237Z",
+      "read": false,
+      "userId": "refugee-68571",
+      "title": "Aid Request Update: COMPLETED",
+      "message": "Aid parcel confirmed handed over and fully delivered.",
+      "type": "success"
+    },
+    {
+      "id": "notif-86117",
+      "timestamp": "2026-10-24T04:41:26.117Z",
+      "read": false,
+      "userId": "refugee-68571",
+      "title": "Aid Request Update: ACCEPTED",
+      "message": "Request accepted by Crescent Relief International. Assigned to field dispatch.",
+      "type": "info"
+    },
+    {
+      "id": "notif-63680",
+      "timestamp": "2026-10-24T04:14:23.680Z",
+      "read": false,
+      "userId": "refugee-68571",
+      "title": "Aid Request Update: COMPLETED",
+      "message": "Aid parcel confirmed handed over and fully delivered.",
+      "type": "success"
+    },
+    {
+      "id": "notif-58306",
+      "timestamp": "2026-10-24T04:14:18.311Z",
+      "read": false,
+      "userId": "refugee-68571",
+      "title": "Aid Request Update: ACCEPTED",
+      "message": "Request accepted by Crescent Relief International. Assigned to field dispatch.",
+      "type": "info"
+    },
+    {
+      "id": "notif-07467",
+      "timestamp": "2026-10-23T12:03:27.467Z",
+      "read": false,
+      "userId": "refugee-68571",
+      "title": "Aid Request Update: COMPLETED",
+      "message": "Aid package physically handed over and QR voucher redeemed at distribution gate.",
+      "type": "success"
+    },
+    {
+      "id": "notif-76691",
+      "timestamp": "2026-10-23T09:41:16.691Z",
+      "read": false,
+      "userId": "refugee-68571",
+      "title": "Aid Request Update: ACCEPTED",
+      "message": "Accepted by Crescent Relief International. Preparing assistance package.",
+      "type": "info"
+    },
+    {
+      "id": "notif-35871",
+      "timestamp": "2026-10-22T11:50:35.871Z",
+      "read": false,
+      "userId": "refugee-68571",
+      "title": "Identity Verification VERIFIED",
+      "message": "in progress",
+      "type": "success"
+    },
+    {
+      "id": "notif-15503",
+      "timestamp": "2026-10-22T11:46:55.503Z",
+      "read": false,
+      "userId": "refugee-31900",
+      "title": "Identity Verification VERIFIED",
+      "message": "done",
+      "type": "success"
+    },
+    {
+      "id": "notif-00852",
+      "timestamp": "2026-10-22T11:46:40.852Z",
+      "read": false,
+      "userId": "refugee-68571",
+      "title": "Identity Verification VERIFIED",
+      "message": "done",
+      "type": "success"
+    },
+    {
+      "id": "notif-37307",
+      "timestamp": "2026-10-22T11:45:37.307Z",
+      "read": false,
+      "userId": "refugee-68571",
+      "title": "Aid Request Update: IN_PROGRESS",
+      "message": "delivered",
+      "type": "info"
+    },
+    {
+      "id": "notif-15270",
+      "timestamp": "2026-10-22T11:45:15.270Z",
+      "read": false,
+      "userId": "refugee-68571",
+      "title": "Aid Request Update: IN_PROGRESS",
+      "message": "ready",
+      "type": "info"
+    },
+    {
+      "id": "notif-01914",
+      "timestamp": "2026-10-22T11:45:01.914Z",
+      "read": false,
+      "userId": "refugee-68571",
+      "title": "Aid Request Update: ACCEPTED",
+      "message": "Accepted by Crescent Relief International. Preparing assistance package.",
+      "type": "info"
+    },
+    {
+      "id": "notif-89767",
+      "timestamp": "2026-10-22T11:44:49.767Z",
+      "read": false,
+      "userId": "refugee-68571",
+      "title": "Aid Request Update: ACCEPTED",
+      "message": "Accepted by Crescent Relief International. Preparing assistance package.",
+      "type": "info"
+    },
+    {
+      "id": "notif-85620",
+      "timestamp": "2026-10-22T04:24:45.620Z",
+      "read": false,
+      "userId": "refugee-85365",
+      "title": "Identity Verification VERIFIED",
+      "message": "Identity confirmed via UNHCR cross-check registry.",
+      "type": "success"
+    },
+    {
+      "id": "notif-85600",
+      "timestamp": "2026-10-22T04:24:45.600Z",
+      "read": false,
+      "userId": "refugee-85365",
+      "title": "Aid Request Update: IN_PROGRESS",
+      "message": "Your ticket #req-85592 (Pediatric Care & Chronic Medication Request) is now in_progress.",
+      "type": "info"
+    },
+    {
+      "id": "notif-32148",
+      "timestamp": "2026-10-22T04:22:12.148Z",
+      "read": false,
+      "userId": "refugee-31900",
+      "title": "Aid Request Update: IN_PROGRESS",
+      "message": "Your ticket #req-32140 (Pediatric Care & Chronic Medication Request) is now in_progress.",
+      "type": "info"
+    }
+  ]
+}
