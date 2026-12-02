@@ -1,0 +1,24 @@
+{
+  "credentials": [
+    {
+      "email": "admin@rais.org",
+      "password": "password123",
+      "role": "admin",
+      "uid": "admin-001"
+    },
+    {
+      "email": "ngo@rais.org",
+      "password": "password123",
+      "role": "ngo",
+      "uid": "ngo-001"
+    },
+    {
+      "email": "refugee@rais.org",
+      "password": "password123",
+      "role": "refugee",
+      "uid": "refugee-001"
+    }
+  ],
+  "ngos": [],
+  "refugees": []
+}
